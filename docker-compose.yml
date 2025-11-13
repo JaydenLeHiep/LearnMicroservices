@@ -44,6 +44,5 @@ services:
       - kafka
 
 
-
 volumes:
   kafka_data:
